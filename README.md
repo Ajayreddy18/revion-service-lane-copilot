@@ -62,7 +62,7 @@ This demo aligns with Revion’s mission by:
 ---
 
 ##  Project Structure
-
+'''
 revion-service-lane-copilot/
 │
 ├─ frontend/ # React + TypeScript frontend
@@ -79,7 +79,7 @@ revion-service-lane-copilot/
 │ │ └─ services.py # Work order generation logic
 │ └─ requirements.txt
 │
-
+'''
 ---
 
 ##  Run the Demo Locally
